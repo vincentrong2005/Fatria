@@ -86,7 +86,10 @@
     "axios": "1.18.1",
     "compare-versions": "^6.1.1",
     "dedent": "^1.7.2",
+<<<<<<< HEAD
     "fflate": "^0.8.3",
+=======
+>>>>>>> e597dbe117d70b26fa3e14543f67f06e28a2e0d2
     "gsap": "^3.15.1",
     "jquery": "^4.1.0",
     "jqueryui": "^1.11.1",
